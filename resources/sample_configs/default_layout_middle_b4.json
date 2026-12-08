@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "school_level": "middle",
+  "measurement_source": "default_middle_b4_standard",
+  "confidence": "template_default",
+  "page": {
+    "paper_size": "B4",
+    "width_mm": 257.0,
+    "height_mm": 364.0,
+    "orientation": "portrait",
+    "margins_mm": {
+      "top": 15.0,
+      "bottom": 14.0,
+      "left": 13.0,
+      "right": 13.0,
+      "header": 8.0,
+      "footer": 10.0
+    }
+  },
+  "columns": {
+    "count": 2,
+    "gap_mm": 9.0,
+    "separator_line": true,
+    "separator_width_mm": 0.12,
+    "separator_color": "#000000",
+    "first_page_header_spans_full_width": true
+  },
+  "typography": {
+    "body_hangul_font": "함초롬바탕",
+    "body_latin_font": "함초롬바탕",
+    "header_font": "함초롬돋움",
+    "box_font": "함초롬바탕",
+    "title_size_pt": 15.0,
+    "subtitle_size_pt": 10.0,
+    "question_stem_size_pt": 10.0,
+    "question_number_bold": true,
+    "passage_size_pt": 10.0,
+    "choice_size_pt": 9.5,
+    "box_text_size_pt": 9.5,
+    "footnote_size_pt": 8.5,
+    "footer_size_pt": 8.5,
+    "line_spacing_percent": 152,
+    "passage_line_spacing_percent": 148,
+    "choice_line_spacing_percent": 140,
+    "char_ratio_percent": 100,
+    "char_spacing_percent": -3
+  },
+  "spacing": {
+    "question_gap_pt": 11.0,
+    "stem_to_passage_pt": 4.0,
+    "passage_to_choices_pt": 4.0,
+    "choice_gap_pt": 1.5,
+    "hanging_indent_pt": 15.0,
+    "choice_indent_pt": 12.0,
+    "box_padding_mm": {
+      "top": 2.2,
+      "bottom": 2.2,
+      "left": 3.0,
+      "right": 3.0
+    }
+  },
+  "header_layout": {
+    "style": "korean_school_standard_box",
+    "show_exam_meta_row": true,
+    "show_student_info_grid": true,
+    "show_score_summary_bar": true,
+    "double_bottom_rule": true,
+    "title_format": "{year}학년도 {semester} {exam_type}",
+    "subject_line_format": "과목: {subject} ({grade})   |   시험시간: {duration_min}분",
+    "notice_text": "※ 선택형 문항은 OMR 카드에, 서술형 문항은 서술형 답안지에 바르게 작성하시오."
+  },
+  "question_conventions": {
+    "number_format": "{num}.",
+    "subjective_prefix": "[서술형 {sub_num}]",
+    "points_format": "[{points}점]",
+    "points_position": "end_of_stem",
+    "choice_symbols": ["①", "②", "③", "④", "⑤"],
+    "default_choice_columns": 1,
+    "short_choice_max_chars_for_2col": 22,
+    "short_choice_max_chars_for_5col": 8,
+    "dialogue_speaker_bold": true,
+    "box_border_width_mm": 0.15,
+    "box_border_color": "#000000",
+    "passage_box_fill": "#FFFFFF",
+    "condition_box_fill": "#F7F7F7",
+    "condition_box_title": "<조 건>",
+    "example_box_title": "<보 기>",
+    "answer_box_lines_default": 2
+  },
+  "footer_layout": {
+    "show_page_number": true,
+    "page_number_format": "- {page} / {total} -",
+    "show_top_rule": true,
+    "academy_name_position": "bottom_center_with_page",
+    "academy_footer_template": "{academy_name}  |  {school_name} {grade} {subject} 실전 대비",
+    "override_school_copyright_with_academy": true
+  }
+}

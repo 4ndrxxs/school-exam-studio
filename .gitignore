@@ -1,0 +1,15 @@
+# Local academy PC specific settings (generated on first run via setup_env.py init)
+config.json
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local exam vault & temporary QA renders
+exam_vault/
+*.log
+.DS_Store
+Thumbs.db

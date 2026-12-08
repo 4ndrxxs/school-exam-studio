@@ -1,0 +1,12 @@
+# school-exam-studio Python dependencies (Windows local academy PC)
+python-docx>=1.1.0
+python-hwpx>=7.0.0
+PyMuPDF>=1.24.0
+pdfplumber>=0.11.0
+lxml>=5.0.0
+PyYAML>=6.0.0
+Pillow>=10.0.0
+opencv-python-headless>=4.9.0
+# Optional (Windows Hancom Office COM bridge for legacy .hwp conversion & native HWP rendering)
+pyhwpx>=1.7.0; platform_system == "Windows"
+pywin32>=306; platform_system == "Windows"
